@@ -560,9 +560,24 @@
   "us10y_chg_bp": -6.7,
   "signal": false,
   "rule": "R3_v1_2026-10-19",
-  "entry": null,
-  "exit": null,
-  "pips": null,
-  "status": "pending"
+  "entry": 160.992,
+  "exit": 161.05,
+  "pips": 5.8,
+  "status": "done",
+  "n_bars": 48
+ },
+ {
+  "date": "2026-12-15",
+  "logged_at_jst_hour": 13,
+  "official": false,
+  "sp_chg_pct": -1.155,
+  "us10y_chg_bp": -2.4,
+  "signal": false,
+  "rule": "R3_v1_2026-10-19",
+  "entry": 161.732,
+  "exit": 161.735,
+  "pips": 0.3,
+  "status": "done",
+  "n_bars": 48
  }
 ]
